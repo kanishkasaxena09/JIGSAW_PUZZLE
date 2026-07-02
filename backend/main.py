@@ -36,7 +36,7 @@ async def upload_image(file: UploadFile = File(...), rows: int = 3, cols: int = 
     
     # Har piece ke liye URL generate karna
     for p in pieces:
-        p["url"] = f"http://localhost:8000/pieces/{puzzle_id}/{p['path']}"
+        p["url"] = f"https://jigsaw-puzzle-2p02.onrender.com/pieces/{puzzle_id}/{p['path']}"
         
     return {"puzzle_id": puzzle_id, "pieces": pieces}
 
