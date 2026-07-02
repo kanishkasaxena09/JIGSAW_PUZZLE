@@ -10,7 +10,7 @@ app = FastAPI()
 # 1. CORS Setup: React (Frontend) aur FastAPI (Backend) ko connect karne ke liye
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"], # "0.0.0.0" ki jagah localhost:3000 dal kar dekho
+    allow_origins=["*"], # "0.0.0.0" ki jagah localhost:3000 dal kar dekho
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
