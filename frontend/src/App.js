@@ -35,7 +35,7 @@ function App() {
     if (!file) return;
     const formData = new FormData();
     formData.append('file', file);
-    const res = await axios.post('http://localhost:8000/upload?rows=3&cols=3', formData);
+    const res = await axios.post('https://jigsaw-puzzle-2p02.onrender.com/upload?rows=3&cols=3', formData);
     let initialPieces = res.data.pieces.map((p, i) => ({ ...p, id: i, currentX: (i % 3) * 150, currentY: Math.floor(i / 3) * 150 }));
     for (let i = initialPieces.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
